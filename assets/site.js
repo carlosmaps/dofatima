@@ -60,7 +60,7 @@
       const encoded = encodeURIComponent(message);
       waLink.href = `https://wa.me/244949369477?text=${encoded}`;
       const subject = encodeURIComponent(`Pedido de informações — ${data.get('assunto')} | ${data.get('nome')}`);
-      mailLink.href = `mailto:defotimaconstruções@gmail.com?subject=${subject}&body=${encoded}`;
+      mailLink.href = `mailto:dofatimaconstrucoes@gmail.com?subject=${subject}&body=${encoded}`;
       status.classList.add('show');
       status.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     });
