@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="pt-AO">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#063c5a">
+    <meta name="description" content="Portefólio visual da DOFATIMA: arquitectura residencial, espaços de lazer e registos de obra.">
+    <title>Portefólio | DOFATIMA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/site.css">
+    <link rel="icon" href="assets/logo-dofatima.png" type="image/png">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Portefólio | DOFATIMA">
+    <meta property="og:description" content="Conheça a selecção visual de projectos, espaços e registos de obra da DOFATIMA.">
+    <style>
+        /* Cards de vídeo mais compactos: quatro por linha no desktop e dois no telemóvel. */
+        .portfolio-video-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+        .portfolio-video-frame { width: 100%; aspect-ratio: 9 / 16; overflow: hidden; background: #062f47; }
+        .portfolio-video-frame video { display: block; width: 100%; height: 100%; object-fit: contain; background: #062f47; }
+        .portfolio-note { margin-top: 26px; }
+        @media (max-width: 900px) { .portfolio-video-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    </style>
+</head>
+<body>
+    <a class="skip-link" href="#conteudo">Saltar para o conteúdo</a>
+    <div class="topbar">
+        <div class="container topbar-inner">
+            <div class="topbar-group"><span>Construção civil · Imobiliária · Prestação de serviços</span></div>
+            <div class="topbar-group secondary"><a href="tel:+244949369477">+244 949 369 477</a><span>Benfica · Luanda</span></div>
+        </div>
+    </div>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html" aria-label="DOFATIMA — página inicial">
+                <img src="assets/logo-dofatima.png" alt="Logótipo DOFATIMA">
+                <span class="brand-copy"><span class="brand-name">DOFATIMA</span><span class="brand-tag">COMÉRCIO E PRESTAÇÃO DE SERVIÇOS</span></span>
+            </a>
+            <button class="menu-toggle" type="button" data-menu-button aria-label="Abrir menu" aria-controls="menu-principal" aria-expanded="false">☰</button>
+            <nav class="nav" id="menu-principal" data-menu aria-label="Navegação principal">
+                <a href="index.html">INÍCIO</a>
+                <a href="sobre.html">EMPRESA</a>
+                <a href="servicos.html">SERVIÇOS</a>
+                <a href="projectos.html">PROJECTOS &amp; IMÓVEIS</a>
+                <a href="portfolio.html" class="active" aria-current="page">PORTFÓLIO</a>
+                <a href="contactos.html" class="nav-cta">CONTACTAR</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="conteudo">
+        <section class="page-hero">
+            <div class="container">
+                <div class="breadcrumb"><a href="index.html">Início</a> / Portefólio</div>
+                <span class="eyebrow">Portefólio DOFATIMA</span>
+                <h1>Projectos, espaços e construção.</h1>
+                <p class="lead">Uma selecção visual de arquitectura residencial, áreas de lazer e registos de obra, apresentada com informação descritiva para cada imagem.</p>
+            </div>
+        </section>
+
+        <section class="section soft">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow">Galeria de projectos</span>
+                    <h2>Uma visão sobre cada projecto.</h2>
+                    <p>Explore as imagens por área de intervenção. As perspectivas digitais estão identificadas como visualizações 3D e a fotografia de obra está assinalada como registo fotográfico.</p>
+                </div>
+                <div class="gallery-tools" role="group" aria-label="Filtrar portefólio">
+                    <button class="filter-btn active" type="button" data-filter="todos" aria-pressed="true">Todos</button>
+                    <button class="filter-btn" type="button" data-filter="residencial" aria-pressed="false">Residencial</button>
+                    <button class="filter-btn" type="button" data-filter="lazer" aria-pressed="false">Espaços de lazer</button>
+                    <button class="filter-btn" type="button" data-filter="execucao" aria-pressed="false">Obra em execução</button>
+                </div>
+
+                <div class="gallery-grid">
+                    <article class="gallery-card" data-category="residencial">
+                        <div class="gallery-img"><img src="assets/portfolio-moradia-fachada.jpg" alt="Visualização 3D da fachada de uma moradia contemporânea, com estacionamento coberto e revestimento decorativo." loading="lazy" decoding="async"></div>
+                        <div class="gallery-copy"><span class="tag">Visualização 3D · Residencial</span><h3>Moradia contemporânea</h3><p>Fachada de linhas rectas, revestimento decorativo e zona de estacionamento coberta, apresentada numa perspectiva arquitectónica tridimensional.</p></div>
+                    </article>
+
+                    <article class="gallery-card" data-category="residencial">
+                        <div class="gallery-img"><img src="assets/portfolio-arruamento.jpg" alt="Visualização 3D de um arruamento interno ladeado por moradias de um conjunto habitacional." loading="lazy" decoding="async"></div>
+                        <div class="gallery-copy"><span class="tag">Visualização 3D · Residencial</span><h3>Arruamento interno</h3><p>Perspectiva de uma via de circulação entre moradias, destacando os acessos individuais, o alinhamento das fachadas e a organização do espaço.</p></div>
+                    </article>
+
+                    <article class="gallery-card" data-category="lazer">
+                        <div class="gallery-img"><img src="assets/portfolio-campo-desportivo.jpg" alt="Visualização 3D de um campo desportivo exterior com relvado sintético e marcações de jogo." loading="lazy" decoding="async"></div>
+                        <div class="gallery-copy"><span class="tag">Visualização 3D · Lazer</span><h3>Campo desportivo recreativo</h3><p>Espaço exterior com relvado sintético, marcações desportivas e área delimitada para a prática de actividades físicas e recreativas.</p></div>
+                    </article>
+
+                    <article class="gallery-card" data-category="execucao">
+                        <div class="gallery-img"><img src="assets/portfolio-obra-alvenaria.jpg" alt="Fotografia de uma obra em fase de alvenaria, com paredes em bloco, elementos de reforço e escoramento provisório." loading="lazy" decoding="async"></div>
+                        <div class="gallery-copy"><span class="tag">Registo fotográfico · Execução</span><h3>Fase de construção em alvenaria</h3><p>Registo de uma fase de execução, com paredes em bloco, elementos verticais de reforço e escoramento provisório visíveis no local.</p></div>
+                    </article>
+
+                    <article class="gallery-card" data-category="residencial">
+                        <div class="gallery-img"><img src="assets/portfolio-conjunto-habitacional.jpg" alt="Visualização 3D aérea da implantação de um conjunto habitacional com moradias, arruamentos e áreas comuns." loading="lazy" decoding="async"></div>
+                        <div class="gallery-copy"><span class="tag">Visualização 3D · Residencial</span><h3>Implantação do conjunto habitacional</h3><p>Vista aérea de uma proposta de implantação, com moradias organizadas em filas, arruamentos internos e espaços comuns integrados no conjunto.</p></div>
+                    </article>
+
+                    <article class="gallery-card" data-category="lazer">
+                        <div class="gallery-img"><img src="assets/portfolio-parque-infantil.jpg" alt="Visualização 3D de uma área exterior infantil com baloiços e escorrega, integrada num pátio pavimentado." loading="lazy" decoding="async"></div>
+                        <div class="gallery-copy"><span class="tag">Visualização 3D · Lazer</span><h3>Espaço de lazer infantil</h3><p>Área exterior de recreio equipada com baloiços e escorrega, integrada num pátio pavimentado e delimitado para actividades infantis.</p></div>
+                    </article>
+                </div>
+
+            
+            </div>
+        </section>
+
+        <section class="section" id="videos">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow">Galeria em vídeo</span>
+                    <h2>Projectos em movimento.</h2>
+                    <p>Quatro espaços reservados para vídeos de apresentação, acompanhamento de obra e visita aos projectos.</p>
+                </div>
+                <div class="gallery-grid portfolio-video-grid">
+                    <article class="gallery-card">
+                        <div class="portfolio-video-frame"><video controls playsinline preload="none" poster="assets/videos/video-01-poster.jpg" aria-label="Vídeo 1 — apresentação do projecto">
+                            <source src="assets/videos/video-01.mp4" type="video/mp4">
+                        </video></div>
+                        <div class="gallery-copy"><span class="tag">Vídeo 01</span><h3>Execução de laje e betonagem</h3><p>Registo da betonagem de uma laje, com aplicação de betão e acompanhamento dos trabalhos em altura.</p></div>
+                    </article>
+                    <article class="gallery-card">
+                        <div class="portfolio-video-frame"><video controls playsinline preload="none" poster="assets/videos/video-02-poster.jpg" aria-label="Vídeo 2 — acompanhamento da obra">
+                            <source src="assets/videos/video-02.mp4" type="video/mp4">
+                        </video></div>
+                        <div class="gallery-copy"><span class="tag">Vídeo 02</span><h3>Moradia em fase de construção</h3><p>Vista da fachada de uma moradia em construção, com varanda, vãos e trabalhos exteriores ainda em desenvolvimento.</p></div>
+                    </article>
+                    <article class="gallery-card">
+                        <div class="portfolio-video-frame"><video controls playsinline preload="none" poster="assets/videos/video-03-poster.jpg" aria-label="Vídeo 3 — espaços e áreas comuns">
+                            <source src="assets/videos/video-03.mp4" type="video/mp4">
+                        </video></div>
+                        <div class="gallery-copy"><span class="tag">Vídeo 03</span><h3>Fachada e entrada da moradia</h3><p>Registo da frente da habitação e da zona de entrada, mostrando os elementos exteriores e os vãos da construção.</p></div>
+                    </article>
+                    <article class="gallery-card">
+                        <div class="portfolio-video-frame"><video controls playsinline preload="none" poster="assets/videos/video-04-poster.jpg" aria-label="Vídeo 4 — visita ao projecto">
+                            <source src="assets/videos/video-04.mp4" type="video/mp4">
+                        </video></div>
+                        <div class="gallery-copy"><span class="tag">Vídeo 04</span><h3>Construção de moradia de dois pisos</h3><p>Vista geral de uma moradia de dois pisos em fase de construção, com estrutura e alvenaria em desenvolvimento.</p></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section soft">
+            <div class="container">
+                <div class="cta-band"><span class="eyebrow">Informações e contactos</span><h2>Tem um projecto em mente?</h2><p>Fale com a DOFATIMA para solicitar informações sobre serviços, projectos e soluções de construção.</p><a class="btn btn-primary" href="contactos.html?assunto=Informação%20sobre%20portefólio">Entrar em contacto →</a></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-brand"><img src="assets/logo-dofatima.png" alt="">
+                        <div><strong>DOFATIMA</strong><small>IMOBILIÁRIA E CONSTRUÇÃO</small></div>
+                    </div>
+                    <p>Compromisso, responsabilidade e qualidade nas soluções de construção civil, serviços e
+                        comercialização de moradias.</p>
+                    <p><strong>Comprometimento. Responsabilidade. Qualidade. Satisfação.</strong></p>
+                </div>
+                <div>
+                    <h3>Explorar</h3>
+                    <div class="footer-links"><a href="index.html">Início</a><a href="sobre.html">A empresa</a><a
+                            href="servicos.html">Serviços</a><a href="projectos.html">Projectos e imóveis</a><a href="portfolio.html">Portefólio</a><a
+                            href="contactos.html">Pedir orçamento</a></div>
+                </div>
+                <div>
+                    <h3>Fale connosco</h3>
+                    <div class="footer-links"><a href="tel:+244949369477">+244 949 369 477</a><a
+                            href="https://wa.me/244949369477" target="_blank" rel="noopener noreferrer">WhatsApp: 949
+                            369 477</a><a
+                            href="mailto:defotimaconstruções@gmail.com">dofatimaconstrucoes@gmail.com</a><a
+                            href="https://www.google.com/maps/search/?api=1&query=Avenida+21+de+Janeiro%2C+Benfica%2C+Luanda%2C+Angola"
+                            target="_blank" rel="noopener noreferrer">Avenida 21 de Janeiro, Bairro Benfica</a><a
+                            class="social-link"
+                            href="https://www.tiktok.com/@dofatimaimobiliaria?_r=1&amp;_t=ZS-9CQ5QgFTguI"
+                            target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"
+                                focusable="false">
+                                <path fill="currentColor"
+                                    d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.01 1.74 4.08 1.1 1.06 2.62 1.6 4.11 1.75v3.93c-1.39-.05-2.78-.38-4.02-.98-.54-.25-1.05-.55-1.55-.87-.01 2.95.01 5.9-.02 8.85-.08 1.41-.55 2.8-1.38 3.95-1.33 1.94-3.61 3.2-5.97 3.24-1.45.08-2.9-.31-4.13-1.08-2.04-1.28-3.33-3.6-3.36-6.02-.12-1.49.29-3 .99-4.31 1.14-1.96 3.2-3.33 5.45-3.59.85-.11 1.71-.05 2.56.08.01 1.44-.04 2.88-.04 4.32-.96-.31-2.06-.23-2.93.3-.64.38-1.12 1.02-1.29 1.75-.14.71-.03 1.5.37 2.12.64 1.07 2.02 1.63 3.22 1.32.81-.2 1.52-.78 1.91-1.52.27-.47.3-1.02.32-1.55.02-7.05-.01-14.09.02-21.14z" />
+                            </svg><span>TikTok · @dofatimaimobiliaria</span></a></div>
+                </div>
+            </div>
+            <div class="footer-bottom"><span>© <span data-year></span> DOFATIMA. Todos os direitos
+                    reservados.</span><span>Luanda, Angola</span></div>
+        </div>
+    </footer><a class="floating-wa"
+        href="https://wa.me/244949369477?text=Bom%20dia%2C%20DOFATIMA.%20Gostaria%20de%20obter%20mais%20informa%C3%A7%C3%B5es."
+        target="_blank" rel="noopener noreferrer" aria-label="Contactar a DOFATIMA pelo WhatsApp"><svg
+            class="whatsapp-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path fill="currentColor"
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.472-.148-.67.15-.197.297-.767.966-.94 1.164-.173.198-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.297-.496.099-.198.05-.372-.025-.521-.074-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.67-.51-.173-.008-.372-.01-.57-.01-.198 0-.52.074-.793.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.095 3.2 5.076 4.487.709.306 1.262.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.999-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.892 6.993c-.003 5.45-4.438 9.885-9.885 9.885m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.89c0 2.096.547 4.142 1.588 5.946L.057 24l6.335-1.662a11.88 11.88 0 0 0 5.658 1.438h.005c6.554 0 11.89-5.335 11.893-11.89a11.82 11.82 0 0 0-3.485-8.398z" />
+        </svg></a>
+    <script src="assets/site.js" defer></script>
+    <script>document.querySelector('[data-year]').textContent = new Date().getFullYear();</script>
+</body>
+</html>

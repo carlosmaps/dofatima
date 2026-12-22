@@ -1,0 +1,28 @@
+DOFATIMA — WEBSITE
+==================
+
+FICHEIROS
+- index.html: página inicial recomendada para alojamento.
+- inicio.html: cópia da página inicial para compatibilidade com o nome anterior.
+- sobre.html, servicos.html, projectos.html, contactos.html: páginas internas.
+- assets/: logótipo, imagens e ficheiros comuns de estilo e comportamento.
+
+COMO TESTAR
+1. Extraia a pasta "Do Fatima".
+2. Abra index.html num navegador ou publique todos os ficheiros mantendo a estrutura de pastas.
+3. Não remova a pasta assets.
+
+CONTACTOS TRANSCRITOS DO FLYER
+Telefone/WhatsApp: +244 949 369 477
+E-mail impresso no flyer: defotimaconstruções@gmail.com
+Morada: Avenida 21 de Janeiro | Bairro Benfica.
+
+ATENÇÃO AO E-MAIL
+O endereço foi transcrito literalmente do flyer. O nome da conta contém "ç" e "õ" antes de @gmail.com. Os nomes de utilizador do Gmail normalmente não aceitam estes caracteres acentuados. Antes de publicar o website, confirme com a empresa o endereço correcto e substitua a ocorrência nos ficheiros contactos.html, site.js e nos rodapés gerados nas páginas.
+
+FORMULÁRIO
+O formulário gera uma mensagem preenchida para WhatsApp ou e-mail. O visitante escolhe o canal e confirma o envio na aplicação. Esta versão é um website estático: não envia e-mails em segundo plano nem guarda pedidos numa base de dados. Para envio simultâneo/automático, será necessário backend (por exemplo, PHP + SMTP) com validação e protecção anti-spam.
+
+CONTEÚDO COMERCIAL
+Os pacotes Ouro, Bronze e Prata, tipologias, localizações e preços foram transcritos do flyer fornecido. Recomenda-se confirmar valores e disponibilidade antes da publicação.
+A galeria de projectos está explicitamente identificada como ilustrativa. Substituir por fotografias e descrições de obras reais quando a empresa as disponibilizar.
